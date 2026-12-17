@@ -1,0 +1,27 @@
+:root {
+    --background-color: #85CED1;
+    --details-color: #06090D;
+    --text-color: #85CED1;
+
+/*Default spacing*/
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+    --space-8: 64px;
+
+
+/*Fonts*/
+    --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+    --text-small: 0.875rem;  
+    --text-base: 1rem;
+    --text-large: 1.25rem; 
+    --text-xl:  1.5rem;
+    --text-2xl: 2rem; 
+
+    --container-max: 66vw;
+}

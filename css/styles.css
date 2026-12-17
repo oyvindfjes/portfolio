@@ -1,0 +1,74 @@
+/*RESET*/
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    line-height: 1.5;
+}
+
+body,
+h1, h2, h3, h4, h5, h6,
+p {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 2rem;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+
+/*STYLE*/
+
+body {
+    padding: 2rem;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--font-body);
+  }
+
+.container {
+    max-width: var(--container-max);
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 2rem);
+    background-color: var(--details-color);
+    border-radius: 2rem;
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+#projects-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.project-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.project-h3 {
+    text-align: center;
+}

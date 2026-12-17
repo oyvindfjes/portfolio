@@ -1,7 +1,8 @@
 :root {
-    --background-color: #85CED1;
-    --details-color: #06090D;
-    --text-color: #85CED1;
+    --background-color: #d9c148;
+    --background-image: linear-gradient(180deg, #bcb2af 0%, #c3471d 100%);
+    --details-color: #FFA213;
+    --text-color: #480058;
 
 /*Default spacing*/
     --space-1: 4px;

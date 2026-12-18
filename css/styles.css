@@ -85,6 +85,12 @@ p {
     border-radius: 2rem;
 }
 
+.project-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
 .projects-item p {
     padding: 0rem 1rem ;
 }
